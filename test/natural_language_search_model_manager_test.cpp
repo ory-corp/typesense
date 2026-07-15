@@ -301,7 +301,7 @@ TEST_F(NaturalLanguageSearchModelManagerTest, ReplicationInitDbReloadsNaturalLan
     ASSERT_TRUE(models_after_dispose.get().empty());
 
     Config::get_instance().set_data_dir(state_dir_path);
-    ReplicationState replication_state(nullptr, nullptr, store, nullptr, nullptr, nullptr, false,
+    ReplicationState replication_state(nullptr, nullptr, store, nullptr, nullptr, false,
                                        &Config::get_instance(), 8, 1000);
 
     ASSERT_EQ(replication_state.init_db(), 0);
