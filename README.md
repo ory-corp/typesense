@@ -1,10 +1,6 @@
 ## Ory modification notice
 
-Ory modified Typesense and applied these changes to `v31` on December 11, 2026.
-
-- **July 15, 2026** — Ory added parallel HTTP event loops to handle concurrent indexing requests.
-- **September 24, 2026** — Ory added `--standalone` mode for single-node indexing without Raft. It processes imports in bounded chunks and preserves write order within each collection.
-- **October 21, 2026** — Ory changed standalone indexing to sync each affected store’s write-ahead log once per request, even when the request imports many documents.
+Ory modified Typesense between July 15 and December 15, 2026. This fork adds parallel HTTP handling and single-node indexing without Raft. Standalone imports run in chunks and sync each affected store’s write-ahead log once per request. Ory also changed the build workflows and deployment image. This fork is licensed under [GPLv3](LICENSE.txt).
 
 <p align="center">
   <a href="https://typesense.org">
