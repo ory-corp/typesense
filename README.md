@@ -1,3 +1,7 @@
+## Ory modification notice
+
+Ory modified Typesense between July 15 and December 15, 2026. This fork adds parallel HTTP handling and single-node indexing without Raft. Standalone imports run in chunks and sync each affected store’s write-ahead log once per request. Ory also changed the build workflows and deployment image. This fork is licensed under [GPLv3](LICENSE.txt).
+
 <p align="center">
   <a href="https://typesense.org">
     <picture>
