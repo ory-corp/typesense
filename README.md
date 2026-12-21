@@ -1,7 +1,3 @@
-## Ory modification notice
-
-Ory modified Typesense between July 15 and December 15, 2026. This fork adds parallel HTTP handling and single-node indexing without Raft. Standalone imports run in chunks and sync each affected store’s write-ahead log once per request. Ory also changed the build workflows and deployment image. This fork is licensed under [GPLv3](LICENSE.txt).
-
 <p align="center">
   <a href="https://typesense.org">
     <picture>
@@ -59,6 +55,7 @@ Ory modified Typesense between July 15 and December 15, 2026. This fork adds par
 ## Quick Links
 
 - [Features](#features)
+- [Ory modification notice](#ory-modification-notice)
 - [Benchmarks](#benchmarks)
 - [Roadmap](#roadmap)
 - [Who's using this](#whos-using-this)
@@ -100,6 +97,10 @@ Ory modified Typesense between July 15 and December 15, 2026. This fork adds par
 - **No Runtime Dependencies:** Typesense is a single binary that you can run locally or in production with a single command.
 
 **Don't see a feature on this list?** Search our issue tracker if someone has already requested it and add a comment to it explaining your use-case, or open a new issue if not. We prioritize our roadmap based on user feedback, so we'd love to hear from you.
+
+## Ory modification notice
+
+Ory modified Typesense between July 15 and December 15, 2026. This fork adds parallel HTTP handling and single-node indexing without Raft. Standalone imports run in chunks and sync each affected store’s write-ahead log once per request. Ory also changed the build workflows and deployment image. This fork is licensed under [GPLv3](LICENSE.txt).
 
 ## Roadmap
 
